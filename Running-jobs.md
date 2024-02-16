@@ -11,3 +11,5 @@
     * See specific [help](https://github.com/mmaiensc/RiboSeq/wiki#analysis-script-help) pages for more details.
     * When done, click `Save` (top left) and close the window.
 1. Click `Submit` to submit the job to the queue.
+
+To run another job on the results of the first (e.g., generating a master file after running the ribo-seq processing), repeat the above steps for the second job script.
