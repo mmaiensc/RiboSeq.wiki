@@ -1,0 +1,1 @@
+Go to [[https://ood.acer.uic.edu/]] and log in to access UIC's OpenOnDemand.
