@@ -1,3 +1,17 @@
+You can extract all files from a tar archive with the following command (in Linux or Mac OS):
+
+```
+tar -xf archive.tar.gz
+```
+
+Or extract specific files using:
+
+```
+tar -xf archive.tar.gz filename
+```
+
+Or use the notes/script below to extract specific files of choice using the wrapper script.
+
 ## Basic setup
 
 Use the `extract_from_tar_job.sh` script to extract specific files from a tar archive.
