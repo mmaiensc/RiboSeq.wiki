@@ -12,6 +12,6 @@
     * When done, click `Save` (top left) and close the window.
 1. Click `Submit` to submit the job to the queue.
     * You can monitor the job status from the `Jobs` page.
-    * After the job completes, there will be a `.log`. file matching your output file prefix. Check for script messages and errors in that file.
+    * After the job completes, there will be a `.log`. file matching your output file prefix. Check for script messages and errors in that file (Using the File Explorer in OpenOnDemand).
 
 To run another job on the results of the first (e.g., generating a master file after running the ribo-seq processing), repeat the above steps for the second job script.
