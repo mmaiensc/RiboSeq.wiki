@@ -52,3 +52,8 @@ ACT41908.1;yaaA      5681    6457    -       peroxide resistance protein%2C lowe
 **GENE_THRESHOLD** Minimum coverage threshold to include a gene in the master file, across both samples.
 
 **CODON_THRESHOLD_SAMPLE** and **CODON_THRESHOLD_TREATMENT** Minimum codon coverage threshold (counts per codon) to include a codon in the master file, for control or treatment samples respectively.
+
+**RPM_SEGMENT** Set to `segment` or `all` to perform codon normalization based on: 
+
+* `segment`: Segmentation of the gene, normalizing separately within the first 10 codons, last 10 codons, and the rest of the gene (default, standard behavior).
+* `all`: Over the entire gene.
