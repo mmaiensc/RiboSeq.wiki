@@ -1,4 +1,4 @@
-**This wiki provides instructions for UIC users of the RiboSeq tools via OpenOnDemand.**
+**This wiki provides instructions for UIC (Mankin lab) users of the RiboSeq tools via OpenOnDemand.**
 
 ## [[Accessing OpenOnDemand]]
 
