@@ -1,1 +1,1 @@
-Go to [[https://ondemand.acer.uic.edu/]] and log in to access UIC's OpenOnDemand using your UIC netid and password.
+Go to [[https://ondemand.acer.uic.edu/]] and log in to access UIC's OpenOnDemand using your UIC netid and password. You will need two-factor authentication enabled on your UIC account.
