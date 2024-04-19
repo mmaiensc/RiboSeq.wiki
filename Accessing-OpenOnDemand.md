@@ -1,1 +1,1 @@
-Go to [[https://ood.acer.uic.edu/]] and log in to access UIC's OpenOnDemand.
+Go to [[https://ondemand.acer.uic.edu/]] and log in to access UIC's OpenOnDemand using your UIC netid and password.
