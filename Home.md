@@ -2,6 +2,11 @@
 
 ## [[Accessing OpenOnDemand]]
 
+Quick notes:
+     * Click the [Lakeshore OnDemand](https://ondemand.acer.uic.edu/pun/sys/dashboard/) to return to the dashboard.
+     * Click `Files` on the top to go to the File Explorer.
+     * Click `Jobs` on the top to compose jobs and check job status.
+
 ## [[Uploading data]]
 
 ## [[Running jobs]]
