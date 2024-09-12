@@ -1,6 +1,6 @@
 1. From the Dashboard, choose `Jobs > Job Composer`.
 1. Choose `New Job > From Specified Path`
-    * Under `Source path`, enter the base folder of our template jobs: `/projects/psci_shura_chi/riboseq/RiboSeq/slurm_scripts`
+    * Under `Source path`, enter the base folder of our template jobs: `/projects/psci_shura/riboseq/RiboSeq/slurm_scripts`
     * Under `Script name`, enter the name of the job script you want to use (e.g., `ribo_processing_job.sh`).
     * You can optionally put a new new in the `Name` field, which will rename the job script when making a copy.
     * Save.
