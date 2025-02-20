@@ -99,9 +99,21 @@ Mapped reads will appear in the secondary output, marked as "BAM" in the manifes
 
 In general, shorter seeds will provide more sensitive alignments, and will work better for short reads or short reference sequences, with some increase in execution time. The default setting has a shorter seed for the filter sequences in anticipation that many of those may be very short (e.g., tRNAs).
 
-**mis** Any alignments with more than this many mismatches are discarded. They will be included in the .bam file, but not in the .assignCount.txt intermediate file (type "AssignCount" in the secondard output manifest).
+**mis** Any alignments with more than this many mismatches are discarded. They will be included in the .bam file, but not in the .assignCount.txt intermediate file (type "AssignCount" in the secondary output manifest).
 
-**Poff** Offset to use from 3' end of read to find P-site.
+**Pmethod** Method to use in calculating P-site. Can be `3p` (3-prime, default), `5p`, or `center`.
+
+The `center` option will trim Poff bases from either end and assign weight of the read fractionally across all remaining bases. For example, if a read is 32bp, is aligned to position 10, and Poff is 15, then positions 25 and 26 will each be given 0.5 counts from the read. Reads that are shorter than 2*Poff+1 will be discarded regardless of -Pmin and -Pmax settings.
+
+Definitions, given alignment start `astart`, alignment length `alen`, and P offset `Poff`:
+
+```
+3p: P = astart + alen - 1 - Poff
+5p: P = astart + Poff
+center: P = (astart + Poff) through (astart + alen - 1 - Poff), inclusive
+```
+
+**Poff** Offset to use to find P-site. See `-Pmethod` for details.
 
 **Pmin** Reads shorter than this will be excluded from the analysis.
 
