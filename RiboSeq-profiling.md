@@ -46,7 +46,7 @@ CTAGA   Sample4
 
 Please use only alphanumeric characters, plus '-', '.', or '_' in the sample names (no spaces, slashes, or other special characters).
 
-NOTE: to skip demultiplexing please provide 'SKIP' to this parameter instead of a barcode name.
+NOTE: to skip demultiplexing please provide 'SKIP' to this parameter instead of a barcode filename.
 
 **REFERENCE** Reference genome in fasta format.
 
